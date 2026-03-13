@@ -1,0 +1,128 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to right, #f6f8ff, #9abdff);
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 36px;
+  color: #222;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+}
+
+h1::before {
+  content: "🧩 ";
+}
+
+select, button {
+  margin: 10px;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+select:hover, button:hover {
+  background-color: #ffffff;
+  color: #000;
+  border-color: #007bff;
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+}
+
+button:hover {
+  background-color: #0f6acb;
+  color: white;
+}
+
+
+.sudoku-container {
+  display: grid;
+  grid-template-columns: repeat(9, 50px);
+  grid-template-rows: repeat(9, 50px);
+  gap: 3px;
+  padding: 15px;
+  background: #fff;
+  border: 3px solid #007bff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.sudoku-container:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  font-size: 22px;
+  border: 1px solid #ccc;
+  background-color: #fdfdfd;
+
+  transition: 0.3s;
+}
+
+.cell:hover {
+  background-color: #eaf4ff;
+}
+
+.cell:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 8px #007bff;
+  animation: pulse 0.5s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    box-shadow: 0 0 8px #007bff;
+  }
+  to {
+    box-shadow: 0 0 16px #007bff;
+  }
+}
+
+
+.sudoku-controls {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#timer {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  margin-top: 165px;
+  margin-right: 320px;
+  font-size: 20px;
+  color: #222;
+  font-weight: bold;
+  background-color: rgba(240, 244, 255, 0);
+  padding: 5px 14px;
+  border-radius: 0px;
+  backdrop-filter: blur(6px);
+}
+
+#result{
+  font-size: 19px;
+  font-weight: bold;
+  font-style: italic;
+}

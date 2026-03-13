@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="sudoku.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    Sudoku Game
+  </title>
+</head>
+
+<body>
+
+  <h1>Sudoku Game</h1>
+
+  <label for="mode">Choose Game Mode:</label>
+  <select id="mode" onchange="toggleCustomInput()">
+    <option value="easy">Easy</option>
+    <option value="medium">Medium</option>
+    <option value="hard">Hard</option>
+  </select>
+ 
+  <button onclick="startGame()">Start Game</button>
+  <div class="timer" id="timer"></div>
+
+  <div class="sudoku-container" id="sudoku"></div>
+  
+
+  <div class="sudoku-controls">
+    <button onclick="checksolution()">Check Solution</button>
+    <button onclick="clearBoard()">Clear Board</button>
+  </div>
+
+  
+  <div class="result" id="result"></div>
+
+
+  <script src="sudoku.js"></script>
+
+</body>
+
+</html>
